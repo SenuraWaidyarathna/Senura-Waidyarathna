@@ -166,6 +166,7 @@ SLIIT City Uni
 - Object-Oriented Programming
 - Database Management Systems
 - Software Engineering
+- Computer Networks
 - Operating Systems
 - Human-Computer Interaction
 
