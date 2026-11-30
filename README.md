@@ -168,6 +168,7 @@ SLIIT City Uni
 - Software Engineering
 - Computer Networks
 - Operating Systems
+- Artificial Intelligence
 - Human-Computer Interaction
 
 ---
